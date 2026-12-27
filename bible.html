@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b45">
+  <meta name="description" content="Read the Malayalam Sathyavedapusthakam Bible online at Eternal Glory Mission.">
+  <title>Read the Bible | Eternal Glory Mission</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{font-family:"DM Sans","Noto Sans Malayalam",sans-serif}
+    .bible-hero{background:linear-gradient(115deg,#102b45,#1b4564);color:#fff;padding:58px 8%}
+    .bible-hero h1{font:600 clamp(34px,5vw,52px)/1.18 "Playfair Display",serif;margin:10px 0}
+    .bible-hero p{color:#d5dfe6;max-width:700px;font-size:13px}
+    .bible-wrap{background:#f4f4f0;padding:34px 7% 75px;min-height:65vh}
+    .reader-shell{max-width:1120px;margin:auto;background:white;box-shadow:0 14px 45px #102b4510;border:1px solid #e8e9e5}
+    .reader-top{padding:25px 28px 22px;border-bottom:1px solid #e9ecee}
+    .reader-title{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+    .reader-title h2{font:600 25px "Playfair Display";color:#102b45;margin:0}
+    .reader-title p{font-size:11px;color:#7b8791;margin:5px 0 0}
+    .source-tag{font-size:10px;color:#a08737;letter-spacing:.08em;font-weight:700}
+    .reader-controls{display:grid;grid-template-columns:1.2fr 1.8fr .8fr .8fr;gap:12px;margin-top:20px}
+    .reader-controls label,.search-wrap label{display:block;font-size:10px;font-weight:700;color:#65717c;margin-bottom:6px}
+    .reader-controls select,.search-wrap input{width:100%;padding:12px 11px;border:1px solid #dce1e4;background:#fff;color:#24394d;font:12px "DM Sans","Noto Sans Malayalam",sans-serif;outline-color:#b59b46;border-radius:0}
+    .reader-tools{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-top:14px}
+    .search-wrap{flex:1;min-width:210px}
+    .font-tools{display:flex;gap:6px}
+    .tool-btn,.chapter-nav button{border:1px solid #d9dfe2;background:white;color:#29435b;padding:10px 13px;font:600 11px "DM Sans";cursor:pointer}
+    .tool-btn:hover,.chapter-nav button:hover{border-color:#b59b46;color:#987d2f}
+    .chapter-nav{display:flex;justify-content:space-between;gap:12px;padding:14px 28px;background:#fafaf8;border-bottom:1px solid #edf0f0}
+    .chapter-nav button:disabled{opacity:.35;cursor:not-allowed}
+    .chapter-nav span{align-self:center;font-size:11px;color:#77828c}
+    .verse-area{padding:28px 34px 40px;max-width:900px;margin:auto}
+    .chapter-heading{text-align:center;margin:0 0 26px;color:#a08737;font:600 24px "Playfair Display"}
+    .verse-list{display:flex;flex-direction:column;gap:0}
+    .verse-row{display:grid;grid-template-columns:36px 1fr;gap:12px;padding:10px 10px;border-bottom:1px solid #f0f1ee;border-radius:2px;scroll-margin:100px}
+    .verse-no{font:700 11px "DM Sans";color:#a48a39;padding-top:5px}
+    .verse-text{font:400 18px/2.05 "Noto Sans Malayalam",sans-serif;color:#263b50}
+    .verse-row.selected{background:#f6f1df;outline:1px solid #e6d8a9}
+    .reader-status{padding:22px;text-align:center;color:#78838c;font-size:12px}
+    .bible-source-note{max-width:1120px;margin:16px auto 0;font-size:10px;line-height:1.7;color:#7d878e}
+    .bible-source-note a{color:#9b8131;text-decoration:underline}
+    .bible-contact{background:#e9e4d6;padding:35px 8%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .bible-contact h3{font:600 24px "Playfair Display";color:#102b45;margin:0}
+    .bible-contact p{font-size:12px;color:#697582;margin:4px 0 0}
+    @media(max-width:760px){.reader-controls{grid-template-columns:1fr 1fr}.reader-title{display:block}.source-tag{display:block;margin-top:10px}.verse-area{padding:22px 14px 30px}.verse-text{font-size:16px;line-height:1.95}.verse-row{grid-template-columns:28px 1fr;gap:8px;padding:9px 4px}.reader-top{padding:22px 17px}.chapter-nav{padding:12px 16px}.bible-contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:430px){.reader-controls{grid-template-columns:1fr 1fr}.reader-controls label{font-size:9px}.reader-controls select{padding:11px 7px}.font-tools{width:100%}.font-tools button{flex:1}}
+  </style>
+</head>
+<body>
+  <div class="topline"><span>“Jesus Christ is the Light of the World”</span><span class="top-contact">Thiruvananthapuram, Kerala, India</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="Eternal Glory Mission home"><img src="assets/egm-logo.jpg" alt="Eternal Glory Mission logo"><span><strong>ETERNAL GLORY MISSION</strong><small>EGM · Kattakada</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#courses">Courses</a><a href="index.html#worship">Worship Resources</a><a href="bible.html">Read the Bible</a><a href="index.html#contact" class="nav-cta">Contact</a></nav>
+  </header>
+
+  <section class="bible-hero">
+    <div class="section-kicker">SCRIPTURE FOR EVERY DAY</div>
+    <h1>Read the Malayalam Bible</h1>
+    <p>സത്യവേദപുസ്തകം · 1910 edition. Choose a testament, book, chapter and verse to read Scripture directly on the EGM website.</p>
+  </section>
+
+  <main class="bible-wrap">
+    <div class="reader-shell">
+      <div class="reader-top">
+        <div class="reader-title"><div><h2>സത്യവേദപുസ്തകം</h2><p>Malayalam Bible · Bible Society of India · 1910 edition</p></div><span class="source-tag">OLD & NEW TESTAMENT</span></div>
+        <div class="reader-controls">
+          <div><label for="testamentSelect">TESTAMENT</label><select id="testamentSelect"><option value="OT">Old Testament</option><option value="NT">New Testament</option></select></div>
+          <div><label for="bookSelect">BOOK / പുസ്തകം</label><select id="bookSelect" disabled><option>Loading books…</option></select></div>
+          <div><label for="chapterSelect">CHAPTER / അദ്ധ്യായം</label><select id="chapterSelect" disabled><option>—</option></select></div>
+          <div><label for="verseSelect">VERSE / വാക്യം</label><select id="verseSelect" disabled><option>All verses</option></select></div>
+        </div>
+        <div class="reader-tools">
+          <div class="search-wrap"><label for="chapterSearch">SEARCH IN THIS CHAPTER</label><input id="chapterSearch" type="search" placeholder="Search Malayalam words…"></div>
+          <div class="font-tools"><button class="tool-btn" id="fontDown" type="button" aria-label="Decrease text size">A−</button><button class="tool-btn" id="fontUp" type="button" aria-label="Increase text size">A+</button><button class="tool-btn" id="resetReader" type="button">Reset</button></div>
+        </div>
+      </div>
+      <div class="chapter-nav"><button id="previousChapter" type="button" disabled>← Previous</button><span id="chapterPosition">Loading Bible text…</span><button id="nextChapter" type="button" disabled>Next →</button></div>
+      <section class="verse-area" aria-live="polite">
+        <h3 class="chapter-heading" id="chapterHeading">വേദപുസ്തകം</h3>
+        <div class="verse-list" id="verseList"><div class="reader-status">Loading the Malayalam Bible…</div></div>
+      </section>
+    </div>
+    <p class="bible-source-note">Text source: the Malayalam Sathyavedapusthakam 1910 PDF supplied for the EGM website. The reader text is extracted from that PDF. If a line looks unusual, use the original <a href="assets/sathyavedapusthakam-1910.pdf" target="_blank" rel="noopener">source PDF</a> for comparison.</p>
+  </main>
+
+  <section class="bible-contact"><div><h3>Need help or prayer?</h3><p>Contact Eternal Glory Mission. We would be glad to hear from you.</p></div><a class="button button-gold" href="index.html#contact">Contact EGM <span>↗</span></a></section>
+
+  <footer class="footer"><div class="footer-brand"><img src="assets/egm-logo.jpg" alt=""><div><strong>ETERNAL GLORY MISSION</strong><small>“Jesus Christ is the Light of the World”</small></div></div><div class="footer-legal">Religious and Charitable Trust · Act 1882 · No. 11/2020</div><div class="footer-bottom"><span>© <span id="year"></span> Eternal Glory Mission. All rights reserved.</span><a href="index.html#home">Back to home ↑</a></div></footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/919605937922?text=Hello%20Eternal%20Glory%20Mission" target="_blank" rel="noopener" aria-label="Chat with EGM on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16.03 3.2A12.7 12.7 0 0 0 5.1 22.35L3.4 28.6l6.4-1.68A12.7 12.7 0 1 0 16.03 3.2Zm0 23.1c-2 0-3.95-.54-5.65-1.57l-.4-.24-3.8 1 1.02-3.7-.26-.42a10.45 10.45 0 1 1 9.1 4.93Zm5.74-7.83c-.31-.16-1.84-.91-2.12-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.36.24-.67.08-.31-.16-1.31-.48-2.49-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.25-.6-.51-.52-.71-.53h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.6s1.13 3.02 1.28 3.23c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.45.2 2 .12.61-.09 1.84-.75 2.1-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg></a>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    let bibleIndex = [];
+    let currentBook = null;
+    let currentChapter = null;
+    let fontSize = 18;
+    const cache = new Map();
+
+    async function initBible(){
+      try{
+        const response = await fetch("bible-index.json");
+        if(!response.ok) throw new Error("Could not load Bible index");
+        bibleIndex = await response.json();
+        populateBooks();
+        await loadSelectedBook();
+      }catch(error){
+        $("verseList").innerHTML = '<div class="reader-status">Bible data could not be loaded. Please open the website through its hosting server or a local web server, not directly as a file.</div>';
+        $("chapterPosition").textContent = "Unable to load";
+      }
+    }
+    function populateBooks(){
+      const testament=$("testamentSelect").value;
+      const options=bibleIndex.filter(b=>b.testament===testament);
+      $("bookSelect").innerHTML=options.map(b=>`<option value="${b.id}">${b.malayalam} · ${b.name}</option>`).join("");
+      $("bookSelect").disabled=false;
+    }
+    async function loadSelectedBook(){
+      const id=$("bookSelect").value;
+      const meta=bibleIndex.find(b=>b.id===id);
+      if(!meta)return;
+      $("verseList").innerHTML='<div class="reader-status">Loading '+meta.malayalam+'…</div>';
+      try{
+        if(!cache.has(id)){
+          const response=await fetch("bible-books/"+id+".json");
+          if(!response.ok) throw new Error("Could not load book");
+          cache.set(id,await response.json());
+        }
+        currentBook=cache.get(id);
+        const chapterOptions=Array.from({length:meta.chapterCount},(_,i)=>i+1);
+        $("chapterSelect").innerHTML=chapterOptions.map(n=>`<option value="${n}">${n}</option>`).join("");
+        $("chapterSelect").disabled=false;
+        $("chapterSelect").value="1";
+        await showChapter(1);
+      }catch(error){
+        $("verseList").innerHTML='<div class="reader-status">This book could not be loaded. Please refresh the page and try again.</div>';
+      }
+    }
+    async function showChapter(number, verseToFocus=null){
+      if(!currentBook)return;
+      currentChapter=currentBook.chapters.find(c=>c.chapter===Number(number));
+      if(!currentChapter)return;
+      $("chapterSelect").value=String(number);
+      $("chapterHeading").textContent=currentBook.malayalam+" · "+number+" അദ്ധ്യായം";
+      $("chapterPosition").textContent=currentBook.name+" · Chapter "+number+" of "+currentBook.chapters.length;
+      const verses=currentChapter.verses||[];
+      $("verseSelect").innerHTML='<option value="">All verses</option>'+verses.map(v=>`<option value="${v.number}">${v.number}</option>`).join("");
+      $("verseSelect").disabled=false;
+      $("verseSelect").value=verseToFocus?String(verseToFocus):"";
+      renderVerses();
+      const max= currentBook.chapters.length;
+      $("previousChapter").disabled=number<=1;
+      $("nextChapter").disabled=number>=max;
+      if(verseToFocus) setTimeout(()=>focusVerse(verseToFocus),100);
+      else $("verseList").scrollIntoView({block:"nearest",behavior:"smooth"});
+    }
+    function renderVerses(){
+      const q=$("chapterSearch").value.trim().toLocaleLowerCase();
+      const selected=$("verseSelect").value;
+      const verses=currentChapter?.verses||[];
+      const shown=verses.filter(v=>(!selected||String(v.number)===selected)&&(!q||v.text.toLocaleLowerCase().includes(q)));
+      if(!shown.length){
+        $("verseList").innerHTML='<div class="reader-status">No matching verses found in this chapter.</div>';
+        return;
+      }
+      $("verseList").innerHTML=shown.map(v=>`<article class="verse-row ${selected===String(v.number)?"selected":""}" id="verse-${v.number}"><span class="verse-no">${v.number}</span><span class="verse-text">${escapeHTML(v.text)}</span></article>`).join("");
+      document.querySelectorAll(".verse-row").forEach(row=>row.addEventListener("click",()=>{
+        const n=row.id.replace("verse-","");
+        $("verseSelect").value=n;
+        renderVerses();
+      }));
+    }
+    function focusVerse(n){
+      const el=$("verse-"+n);
+      if(el)el.scrollIntoView({behavior:"smooth",block:"center"});
+    }
+    function escapeHTML(value){
+      return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    }
+    $("testamentSelect").addEventListener("change",()=>{populateBooks();loadSelectedBook();});
+    $("bookSelect").addEventListener("change",loadSelectedBook);
+    $("chapterSelect").addEventListener("change",()=>showChapter(Number($("chapterSelect").value)));
+    $("verseSelect").addEventListener("change",()=>{renderVerses();if($("verseSelect").value)focusVerse($("verseSelect").value);});
+    $("chapterSearch").addEventListener("input",renderVerses);
+    $("fontUp").addEventListener("click",()=>{fontSize=Math.min(30,fontSize+1);document.documentElement.style.setProperty("--bible-font",fontSize+"px");document.querySelectorAll(".verse-text").forEach(el=>el.style.fontSize=fontSize+"px");});
+    $("fontDown").addEventListener("click",()=>{fontSize=Math.max(14,fontSize-1);document.querySelectorAll(".verse-text").forEach(el=>el.style.fontSize=fontSize+"px");});
+    $("resetReader").addEventListener("click",()=>{fontSize=18;$("chapterSearch").value="";$("verseSelect").value="";renderVerses();document.querySelectorAll(".verse-text").forEach(el=>el.style.fontSize=fontSize+"px");});
+    $("previousChapter").addEventListener("click",()=>{if(currentChapter&&currentChapter.chapter>1)showChapter(currentChapter.chapter-1);});
+    $("nextChapter").addEventListener("click",()=>{if(currentChapter&&currentChapter.chapter<currentBook.chapters.length)showChapter(currentChapter.chapter+1);});
+    document.querySelector(".menu-toggle").addEventListener("click",()=>{const nav=document.querySelector(".nav"),open=nav.classList.toggle("open");document.querySelector(".menu-toggle").setAttribute("aria-expanded",String(open));});
+    document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".nav").classList.remove("open")));
+    $("year").textContent=new Date().getFullYear();
+    initBible();
+  </script>
+</body>
+</html>

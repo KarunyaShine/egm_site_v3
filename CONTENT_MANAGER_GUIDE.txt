@@ -1,0 +1,14 @@
+EGM CONTENT MANAGER — QUICK GUIDE
+
+This is for the one authorised person who will add worship songs and Bible verses.
+
+1. Open the Google Form using the FORM RESPONDER LINK provided by the EGM administrator.
+2. Select Song Lyrics or Bible Verse.
+3. Enter the title.
+4. Paste the full lyrics or verse text. Keep line breaks where they belong.
+5. For Bible verses, enter the reference (for example, John 3:16).
+6. Submit the form.
+7. The website will show the new entry after the Google Sheet is updated and the website page is refreshed.
+
+Do not use or share the Form EDIT link. The edit link is for the form administrator only.
+The Form RESPONDER link should be kept with the authorised content manager. It is not displayed on the public EGM website.
